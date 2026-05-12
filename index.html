@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anubhav Kashyap | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Anubhav</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <div class="theme-toggle">
+                    <input type="checkbox" id="theme-switch" class="theme-switch">
+                    <label for="theme-switch" class="theme-label">
+                        <span class="sun-icon">☀️</span>
+                        <span class="moon-icon">🌙</span>
+                        <span class="toggle-ball"></span>
+                    </label>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content reveal">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-title">Anubhav Kashyap</h1>
+            <h2 class="hero-subtitle">Full Stack Developer</h2>
+            <p class="hero-bio">
+                I craft elegant solutions through clean code and thoughtful design with backend. 
+                Passionate about building scalable web applications and creating 
+                seamless user experiences that make a difference.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="#" class="btn btn-secondary" download>
+                    <span id="openResume" class="cv-btn">📄</span>
+                    Download CV
+                </a>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            <div class="about-wrapper reveal">
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <span><img src="images/profile picture.png"></span>
+                    </div>
+                    <div class="about-image-decoration"></div>
+                </div>
+                <div class="about-content">
+                    <h3 class="about-heading">Full Stack Developer based in India</h3>
+                    <p class="about-text">
+                        With over 1+ years of experience in web development, I specialize in creating 
+                        robust, scalable applications that solve real-world problems. My journey began 
+                        with a passion for technology and has evolved into a career focused on delivering 
+                        exceptional digital experiences.
+                    </p>
+                    <p class="about-text">
+                        I believe in writing clean, maintainable code and staying up-to-date with the 
+                        latest industry trends. When I&apos;m not coding, you can find me contributing to 
+                        open-source projects, mentoring aspiring developers, or exploring new technologies.
+                    </p>
+                    
+                    <div class="about-details">
+                        <div class="about-detail-item">
+                            <span class="detail-icon">&#128188;</span>
+                            <div class="detail-content">
+                                <h4>Experience</h4>
+                                <p>1+ Years</p>
+                            </div>
+                        </div>
+                        <div class="about-detail-item">
+                            <span class="detail-icon">&#127891;</span>
+                            <div class="detail-content">
+                                <h4>Education</h4>
+                                <p>BCA (Bachelor of Computer Application)</p>
+                            </div>
+                        </div>
+                        <div class="about-detail-item">
+                            <span class="detail-icon">&#128187;</span>
+                            <div class="detail-content">
+                                <h4>Projects</h4>
+                                <p>40+ Completed</p>
+                            </div>
+                        </div>
+                        <div class="about-detail-item">
+                            <span class="detail-icon">&#129309;</span>
+                            <div class="detail-content">
+                                <h4>Clients</h4>
+                                <p>10+ Satisfied</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-highlights">
+                        <h4 class="highlights-title">What I Do</h4>
+                        <div class="highlights-grid">
+                            <div class="highlight-card">
+                                <span class="highlight-icon">&#127760;</span>
+                                <h5>Web Development</h5>
+                                <p>Building responsive, performant websites and web applications using modern frameworks.</p>
+                            </div>
+                            <div class="highlight-card">
+                                <span class="highlight-icon">&#128241;</span>
+                                <h5>Mobile Apps</h5>
+                                <p>Creating cross-platform mobile applications with React Native and Flutter.</p>
+                            </div>
+                            <div class="highlight-card">
+                                <span class="highlight-icon">&#9729;&#65039;</span>
+                                <h5>Cloud Architecture</h5>
+                                <p>Designing scalable cloud infrastructure on AWS, Azure, and Google Cloud.</p>
+                            </div>
+                            <div class="highlight-card">
+                                <span class="highlight-icon">&#128202;</span>
+                                <h5>Data Solutions</h5>
+                                <p>Implementing database design, API development, and data analytics solutions.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cta">
+                        <a href="#contact" class="btn btn-primary">Let&apos;s Work Together</a>
+                        <!-- <a href="#" id="openResume" class="cv-btn" download>
+                            <span class="btn-icon">&#128196;</span>
+                            Download Resume
+                        </a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Technologies I work with to bring ideas to life</p>
+            </div>
+            <div class="skills-grid reveal">
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/html.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">HTML</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/css.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">CSS</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/js.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">JavaScript</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/react.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">React</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/python.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">Python</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/django.jfif" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">Django</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/mysql.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">MySQL</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/bootstrap.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">BootStrap</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/github.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">GitHub</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/git.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">Git</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/aws.png" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">AWS</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/django rest framework.jfif" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">DRF</span>
+                </div>
+                <div class="skill-badge">
+                    <span class="skill-icon"><img src="images/icons8-kotlin.svg" style="width: 100px; height: 100px;"></span>
+                    <span class="skill-name">KOTLIN</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Some of my recent work and side projects</p>
+            </div>
+            <div class="projects-grid reveal">
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span>
+                                <img src="images/Screenshot 2026-01-11 184359.png">
+                            </span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">View Live</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">A full-featured online store with cart functionality, payment integration, and admin dashboard.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                        <a href="#" class="source-link" target="_blank" rel="noopener noreferrer">
+                            <span class="source-icon">💻</span>
+                            Source Code
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span>
+                                <img src="images/chart.png.png">
+                            </span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">View Live</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Analytics Dashboard</h3>
+                        <p class="project-description">Real-time data visualization dashboard with interactive charts and custom reporting features.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">SQLite3</span>
+                        </div>
+                        <a href="#" class="source-link" target="_blank" rel="noopener noreferrer">
+                            <span class="source-icon">💻</span>
+                            Source Code
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span>
+                                <img src="images/todo app.png">
+                            </span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">View Live</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Todo Application</h3>
+                        <p class="project-description">Real-time Todo app with store daily chats, shedule and Content.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Amazon CLI</span>
+                        </div>
+                        <a href="#" class="source-link" target="_blank" rel="noopener noreferrer">
+                            <span class="source-icon">💻</span>
+                            Source Code
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span>
+                                <img src="images/photo editor.png">
+                            </span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">View Live</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Photo Editor</h3>
+                        <p class="project-description">Photo Editor tool for generating blog, posts, social media content, and marketing copy.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="source-link" target="_blank" rel="noopener noreferrer">
+                            <span class="source-icon">💻</span>
+                            Source Code
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span>
+                                <img src="images/addmission app with jquery.png">
+                            </span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">View Live</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">CRUD Application</h3>
+                        <p class="project-description">CRUD app is helping for office work like create data, read data, update data and delete data.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">SQLite3</span>
+                        </div>
+                        <a href="#" class="source-link" target="_blank" rel="noopener noreferrer">
+                            <span class="source-icon">💻</span>
+                            Source Code
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <span>
+                                <img src="images/quiz app.png">
+                            </span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">View Live</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Quiz App</h3>
+                        <p class="project-description">This app help for student to create quizez and take quiz to complete the task.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">SQLite3</span>
+                        </div>
+                        <a href="#" class="source-link" target="_blank" rel="noopener noreferrer">
+                            <span class="source-icon">💻</span>
+                            Source Code
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have a project in mind? Let&apos;s work together</p>
+            </div>
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>anubhav23697190@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Kanpur, uttar pradesh</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💼</span>
+                        <div>
+                            <h4>Availability</h4>
+                            <p>Open for opportunities</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/anubhav3881-max" class="social-link" aria-label="GitHub">GH</a>
+                        <a href="https://www.linkedin.com/in/anubhav-kashyap-69722b384/?skipRedirect=true" class="social-link" aria-label="LinkedIn">LI</a>
+                        <a href="www.youtube.com/@CodeMinuteDev" class="social-link" aria-label="YouTube">YT</a>
+                        <a href="https://www.instagram.com/pystack.dev?igsh=MWV2ejdodXFycDA4dA==" class="social-link" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="John Smith" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry" required>
+                        <span class="error-message" id="subject-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+                        <span class="error-message" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading">Sending...</span>
+                    </button>
+                    <!-- <div class="form-success" id="form-success">
+                        <span class="success-icon">✓</span>
+                        <p>Thank you! Your message has been sent successfully.</p>
+                    </div> -->
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- resume start -->
+    <section>
+<!-- Download CV Button -->
+<!-- <button id="openResume" class="cv-btn">Download CV</button> -->
+
+<!-- Modal -->
+<div class="resume-modal" id="resumeModal">
+
+  <div class="resume-box">
+
+    <!-- Close Button -->
+    <span class="close-btn" id="closeResume">&times;</span>
+
+    <!-- Resume Content -->
+    <div class="resume-content">
+
+      <h1>Anubhav Kashyap</h1>
+      <p>Full Stack Developer</p>
+
+      <hr>
+
+      <h2>About Me</h2>
+      <p>
+        Passionate Full Stack Developer skilled in HTML, CSS,
+        JavaScript, Python and Django. I love building modern
+        responsive websites and web applications.
+      </p>
+
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Django</li>
+        <li>Git & GitHub</li>
+      </ul>
+
+      <h2>Projects</h2>
+      <ul>
+        <li>Portfolio Website</li>
+        <li>Quiz Web App</li>
+        <li>Weather App</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>Email: anubhav23697190@.com</p>
+      <p>Phone: +91 6388497273</p>
+
+    </div>
+
+  </div>
+
+</div>
+    </section>
+    <!-- resume end -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Anubhav Kashyap. All rights reserved.</p>
+            <p>Built with passion and clean code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    const form = document.getElementById("contact-form");
+
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const subject = document.getElementById("subject").value;
+      const message = document.getElementById("message").value;
+
+      const text = `New Portfolio Message
+
+Name: ${name}
+Email: ${email}
+Subject: ${subject}
+Message: ${message}`;
+
+      // Apna WhatsApp Number yaha daalo
+      const phoneNumber = "916388497273";
+
+      const whatsappURL =
+        `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
+
+      window.open(whatsappURL, "_blank");
+    });
+  </script>
+</body>
+</html>
